@@ -1,0 +1,9 @@
+{
+  "name": "Zenon Core AI",
+  "description": "Gelişmiş AI sohbet, arama ve sanatsal görsel motoru.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
